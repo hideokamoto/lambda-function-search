@@ -35,7 +35,6 @@
     "cli"
   ],
   "license": "MIT",
-  "main": "lib/index.js",
   "oclif": {
     "bin": "lambda-function-search",
     "commands": {
@@ -61,6 +60,5 @@
     "test": "echo \"No tests yet\"",
     "typecheck": "tsc -p . --noEmit"
   },
-  "types": "lib/index.d.ts",
   "packageManager": "pnpm@10.34.9"
 }
