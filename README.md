@@ -12,7 +12,7 @@ A CLI tool to search and list AWS Lambda functions across regions with filtering
 
 ## Requirements
 
-- Node.js >= 18.0.0
+- Node.js 22.x, 24.x, or 26.x and later ([end-of-life](https://nodejs.org/en/about/previous-releases) versions are not supported)
 - AWS credentials configured (via AWS CLI, environment variables, or IAM role)
 
 ## What's New in v0.6.0
